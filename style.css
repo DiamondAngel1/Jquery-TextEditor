@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif; 
+    padding: 20px; 
+    background: #f4f4f4; 
+}
+#saveNewsBtn { 
+    padding: 10px 20px; 
+    font-size: 16px; 
+    background: #0078D4; 
+    color: #fff; 
+    border: none; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    margin-bottom: 30px; 
+}
+.newsBlock {
+    background: #fff;
+    padding: 20px; 
+    margin-bottom: 20px; 
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05); 
+    font-size: 16px; 
+    line-height: 1.6; 
+    color: #222;
+    display: inline-block; 
+    max-width: 100%; 
+    min-width: 200px; 
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    vertical-align: top;
+}
+.newsBlock img { 
+    max-width: 100%; 
+    height: auto; 
+    display: block; 
+    object-fit: contain; 
+    box-sizing: border-box; 
+}
+.newsBlock img.align-left { 
+    float: left; 
+    margin: 0 15px 15px 0; 
+}
+.newsBlock img.align-center { 
+    display: block; 
+    margin: 0 auto 15px auto; 
+}
+.newsBlock img.align-right { 
+    float: right; 
+    margin: 0 0 15px 15px; 
+}
+.tox-statusbar__branding, .tox-promotion { 
+    display: none !important; 
+}
